@@ -1,0 +1,11 @@
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.csproj.AssemblyReference.cache
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.Form1.resources
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.Properties.Resources.resources
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.csproj.GenerateResource.cache
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\bin\Debug\TibiaWinForms.exe.config
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\bin\Debug\TibiaWinForms.exe
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\bin\Debug\TibiaWinForms.pdb
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.exe
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.pdb
+C:\Users\PC\OneDrive\Área de Trabalho\jogo\TibiaWinForms\obj\Debug\TibiaWinForms.exe.config
